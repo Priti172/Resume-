@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Priti Malviya </title>
+  <style>
+    :root{
+      --accent:#0b5cff;
+      --muted:#555;
+      --bg:#f7f9ff;
+      --card:#ffffff;
+      font-size:16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background:var(--bg);
+      color:#111;
+      line-height:1.45;
+      padding:24px;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .resume-wrap{
+      max-width:900px;
+      margin:0 auto;
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(15,20,40,0.08);
+      overflow:hidden;
+    }
+
+    header{
+      display:flex;
+      gap:20px;
+      padding:28px;
+      align-items:center;
+      border-bottom:1px solid #eee;
+      background:linear-gradient(90deg,rgba(11,92,255,0.06),transparent);
+    }
+    .avatar{
+      width:84px;
+      height:84px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent),#7ea8ff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:28px;
+      flex-shrink:0;
+      box-shadow:0 4px 12px rgba(11,92,255,0.12);
+    }
+    .head-info h1{
+      margin:0;
+      font-size:22px;
+      letter-spacing:0.2px;
+    }
+    .head-info p{
+      margin:6px 0 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .contact{
+      margin-top:10px;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      font-size:13px;
+    }
+    .contact a{ color:var(--accent); text-decoration:none; }
+
+    .main{
+      display:grid;
+      grid-template-columns: 1fr 330px;
+      gap:28px;
+      padding:24px 28px 36px;
+    }
+
+    .section{ margin-bottom:18px; }
+    .section h2{
+      margin:0 0 10px;
+      font-size:16px;
+      color:#06204a;
+      border-left:4px solid var(--accent);
+      padding-left:10px;
+    }
+
+    .objective p{ margin:0; color:var(--muted); }
+
+    .edu-item, .intern-item, .project-item{
+      margin-bottom:10px;
+    }
+    .edu-item .meta, .intern-item .meta{
+      color:var(--muted);
+      font-size:13px;
+    }
+    .skills-list{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .skill-chip{
+      background:#f1f5ff;
+      border-radius:8px;
+      padding:6px 10px;
+      font-size:13px;
+      color:#0b3aa8;
+    }
+
+    .side{
+      background:#fbfdff;
+      border-left:1px dashed #eef3ff;
+      padding-left:20px;
+    }
+
+    ul.simple{ padding-left:18px; margin:6px 0; color:var(--muted); }
+    .other-skills{ display:grid; grid-template-columns:repeat(2,1fr); gap:6px; }
+    .btn-row{ display:flex; gap:10px; margin-top:12px; }
+    .btn{
+      border:0;
+      padding:8px 12px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn-print{ background:var(--accent); color:white; }
+    .btn-download{ background:#e9f2ff; color:var(--accent); }
+
+    footer{
+      padding:18px 28px;
+      border-top:1px solid #f0f0f0;
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:linear-gradient(90deg,transparent, rgba(11,92,255,0.02));
+    }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .main{ grid-template-columns:1fr; }
+      .side{ border-left:0; padding-left:0; margin-top:8px; background:transparent; }
+    }
+
+    /* Print-friendly */
+    @media print{
+      body{ background:white; padding:0; }
+      .resume-wrap{ box-shadow:none; border-radius:0; }
+      .btn-row, header .avatar{ display:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-wrap" role="document" aria-label="Priti Malviya Resume">
+    <header>
+      <div class="avatar" aria-hidden="true">PM</div>
+      <div class="head-info">
+        <h1>PRITI MALVIYA</h1>
+        <p class="contact">
+          <span>Mobile: +91 8602595354</span> •
+          <span>Email: <a href="mailto:pritimalviya25@gmail.com">pritimalviya25@gmail.com</a></span> •
+          <span>LinkedIn: <a href="https://www.linkedin.com/in/priti-malviya-244" target="_blank" rel="noopener">linkedin.com/in/priti-malviya-244</a></span>
+        </p>
+      </div>
+      <div style="margin-left:auto; text-align:right;">
+        <div style="font-size:12px; color:var(--muted)">Resume</div>
+        <div class="btn-row" style="justify-content:flex-end;">
+         
+      </div>
+    </header>
+
+    <div class="main">
+      <!-- Left / main content -->
+      <main>
+        <section class="section objective" aria-labelledby="obj">
+          <h2 id="obj">Objective</h2>
+          <p>
+            A dedicated and self-motivated Computer Science graduate seeking a challenging role in an IT company or department where I can utilize my technical, communication, and problem-solving skills to contribute to the organization’s growth.
+          </p>
+        </section>
+
+        <section class="section education" aria-labelledby="edu">
+          <h2 id="edu">Educational Qualification</h2>
+
+          <div class="edu-item">
+            <strong>B.Tech in Computer Science Engineering</strong><br>
+            <div class="meta">Sage University, Indore (2021 – 2024) • CGPA: 8.54</div>
+          </div>
+
+          <div class="edu-item">
+            <strong>Diploma in Computer Science</strong><br>
+            <div class="meta">Govt. Women's Polytechnic College, Indore (2018 – 2021) • CGPA: 7.54</div>
+          </div>
+
+          <div class="edu-item">
+            <strong>High Secondary School</strong><br>
+            <div class="meta">Angel Heart Academy, Indore (2018) • Percentage: 78%</div>
+          </div>
+        </section>
+
+        <section class="section internships" aria-labelledby="int">
+          <h2 id="int">Internship Experience</h2>
+
+          <div class="intern-item">
+            <strong>Web Development Intern</strong> <span class="meta"> (Jan 2024 – Mar 2024)</span>
+            <ul class="simple">
+              <li>Collaborated with cross-functional teams to gather project requirements and offer design recommendations.</li>
+              <li>Addressed design challenges by finding creative solutions to improve usability and performance.</li>
+            </ul>
+          </div>
+
+          <div class="intern-item">
+            <strong>Front end Development Intern</strong>
+            <ul class="simple">
+              <li>Designed over 50% of creative web pages using HTML, CSS, Bootstrap.</li>
+              <li>Applied responsive design principles and CSS media queries to achieve ~60% adaptive web pages.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section projects" aria-labelledby="proj">
+          <h2 id="proj">Projects Undertaken</h2>
+
+          <div class="project-item">
+            <strong>Calculator Generator:</strong>
+            <div class="meta">Created a calculator using HTML, CSS, and JavaScript for basic arithmetic operations.</div>
+          </div>
+
+          <div class="project-item">
+            <strong>Resume Generator:</strong>
+            <div class="meta">Developed a resume generator website interface with ~70% accuracy using HTML, CSS, Bootstrap, and JavaScript.</div>
+          </div>
+
+          <div class="project-item">
+            <strong>File Tracking System (FTS):</strong>
+            <div class="meta">Designed a web-based application for tracking the status of receipts and files to ensure efficient monitoring.</div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Right / side bar -->
+      <aside class="side" aria-label="Sidebar">
+        <section class="section skills" aria-labelledby="skills">
+          <h2 id="skills">Technical Skills</h2>
+
+          <div style="margin-bottom:8px;"><strong>Programming Languages</strong></div>
+          <div class="skills-list" aria-hidden="true">
+            <span class="skill-chip">HTML</span>
+            <span class="skill-chip">CSS</span>
+            <span class="skill-chip">C</span>
+            <span class="skill-chip">C++ (Basic)</span>
+            <span class="skill-chip">DBMS</span>
+          </div>
+
+          <div style="margin-top:10px;"><strong>Database</strong></div>
+          <div class="skills-list" style="margin-bottom:8px;">
+            <span class="skill-chip">MySQL (Basic)</span>
+          </div>
+
+          <div style="margin-top:10px;"><strong>Tools</strong></div>
+          <div class="skills-list">
+            <span class="skill-chip">GitHub</span>
+            <span class="skill-chip">VS Code</span>
+            <span class="skill-chip">Canva</span>
+            <span class="skill-chip">Sublime Text</span>
+          </div>
+        </section>
+
+        <section class="section certs" aria-labelledby="cert">
+          <h2 id="cert">Certifications</h2>
+          <ul class="simple">
+            <li>Workshop on HTML5</li>
+          </ul>
+        </section>
+
+        <section class="section other" aria-labelledby="other">
+          <h2 id="other">Other Skills & Competencies</h2>
+          <div class="other-skills">
+            <div>Good Communication</div>
+            <div>Teamwork</div>
+            <div>Leadership</div>
+            <div>Hard & Smart Working</div>
+            <div>Adaptability</div>
+            <div>Self-confidence</div>
+            <div>Time Management</div>
+          </div>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer>
+      <div><strong>Date:</strong> —</div>
+      <div><strong>Place:</strong> Indore MP</div>
+    </footer>
+  </div>
+
+  <script>
+    // Download the current HTML content as a file
+    function downloadHTML(){
+      const htmlContent = document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Priti_Malviya_Resume.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
